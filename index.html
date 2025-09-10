@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Formulario de Equipo</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="login">
+    <form class="form">
+      <label for="nombre">Nombre:</label>
+      <input type="text" class="inputNombre" name="nombre" id="nombre" required />
+
+      <label for="color">Color de fondo:</label>
+      <select name="color" id="color" required>
+        <option value="" disabled selected>Selecciona un color</option>
+        <option value="red">Rojo</option>
+        <option value="green">Verde</option>
+        <option value="blue">Azul</option>
+      </select>
+
+      <fieldset>
+        <legend>Equipo</legend>
+        <input type="radio" name="equipo" value="gatos" id="gatos" required />
+        <label for="gatos">Gatos</label>
+
+        <input type="radio" name="equipo" value="leones" id="leones" />
+        <label for="leones">Leones</label>
+
+        <input type="radio" name="equipo" value="ratones" id="ratones" />
+        <label for="ratones">Ratones</label>
+      </fieldset>
+
+      <button type="submit">Enviar</button>
+    </form>
+  </div>
+
+  <div class="userPage" style="display: none;">
+    <img class="imgEquipo" src="" alt="Imagen del equipo" />
+    <h1 class="text-saludo">Hola <span class="nombreUsuario">Usuario</span></h1>
+    <p>Perteneces al equipo <span class="equipo">equipo</span></p>
+  </div>
+
+    <div class="userPage" style="display: none;">
+  <img class="imgEquipo" src="" alt="Imagen del equipo" />
+  <h1 class="text-saludo">Hola <span class="nombreUsuario">Usuario</span></h1>
+  <p>Perteneces al equipo <span class="equipo">equipo</span></p>
+  <button class="btnCerrar">Cerrar sesión</button>
+</div>
+
+  </script>
+</body>
+</html>
